@@ -44,7 +44,7 @@ function showQuestions() {
     });
 
     choicesElement.innerHTML = "";
-    resultElement.textContent = "";
+    resultElement.innerHTML = "";
 
     const shuffledChoices = [...q.choices].sort(() => Math.random()-0.5)
 
@@ -85,8 +85,9 @@ function checkAnswer(choice) {
             question_no: currentQuestion + 1,
             result: 'wrong'
         });
-        resultElement.textContent =
-            `❌ 正解は「${q.correct}」`;
+        resultElement.innerHTML =
+            `❌ 正解は　${q.correct}`;
+        MathJax.typesetPromise();
         resultElement.style.color = "red";
     }
     explanationElement.textContent = `${q.explanation}`;
