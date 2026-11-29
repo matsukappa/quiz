@@ -18,6 +18,7 @@ let currentQuestion = 0;
 let score = 0;
 
 const selectedCategory = localStorage.getItem("category");
+const selectedCategoryID = localStorage.getItem("categoryID");
 const wordElement = document.getElementById("quest");
 const choicesElement = document.getElementById("choices");
 const resultElement = document.getElementById("result");
@@ -49,10 +50,8 @@ function showQuestions() {
 
     shuffledChoices.forEach(choice => {
         const button = document.createElement("button");
-
-        button.textContent = choice;
+        button.innerHTML = choice;
         button.className = "choice-btn";
-
         button.addEventListener("click", function () {
             checkAnswer(choice);
         });
@@ -61,6 +60,7 @@ function showQuestions() {
     });
     explanationElement.textContent = ``;
     nextBtn.style.display = "none";
+    MathJax.typesetPromise();
 }
 
 function checkAnswer(choice) {
@@ -89,7 +89,6 @@ function checkAnswer(choice) {
             `❌ 正解は「${q.correct}」`;
         resultElement.style.color = "red";
     }
-
     explanationElement.textContent = `${q.explanation}`;
 
     const buttons =
@@ -117,8 +116,10 @@ nextBtn.addEventListener("click", function () {
         });
         if (score === questions.length){
             //全問正解の時
+            localStorage.setItem(`clear_${selectedCategoryID}` ,"true");
             location.href = "scratch.html";
         } else {
+            localStorage.setItem(`clear_${selectedCategoryID}` ,"false");
             document.querySelector(".container").innerHTML = `
                 <div style="text-align: center;">
                 <h1>終了</h1>
@@ -137,6 +138,7 @@ nextBtn.addEventListener("click", function () {
                 location.reload();
             });
         }
+            
     }    
     
 });
