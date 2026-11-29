@@ -16,6 +16,7 @@
 
 <h1>AI関連クイズ</h1>
 <div class="button-area">
+  <button id="btn-aimodel" onclick="startQuiz('生成AIモデル','aimodel')">生成AIモデル</button>
   <button id="btn-aiboom" onclick="startQuiz('AIのブーム','aiboom')">AIのブーム</button>
   <button id="btn-aiagent" onclick="startQuiz('AIエージェント','aiagent')">AIエージェント</button>
   <button id="btn-rag" onclick="startQuiz('RAG','rag')">RAG</button>
@@ -30,6 +31,7 @@
 
 <script>
 const categoryList = [
+    { id: "aimodel", name: "生成AIモデル" },
     { id: "aiboom", name: "AIのブーム" },
     { id: "aiagent", name: "AIエージェント" },
     { id: "rag", name: "RAG" },

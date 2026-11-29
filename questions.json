@@ -396,6 +396,49 @@
         "explanation": "標準偏差はデータの散らばりの指標、標本誤差は標本平均が母平均からどのくらい異なるかを示す指標です"
     },
     {
+        "categoryID": "aimodel",
+        "category": "生成AIモデル",
+        "quest": "CNNを構成する主な3つといえば？",
+        "correct": "畳み込み層、プーリング層、全結合層",
+        "choices": ["畳み込み層、プーリング層、全結合層", "エンコーダ、デコーダ、セルフアテンション", 
+        "入力ゲート、忘却ゲート、出力ゲート", "ReLU関数、Softmax関数、シグモイド関数"],
+        "explanation": "畳み込み層で特徴を抽出し、プーリング層で計算量を減らし、全結合層で分類や回帰を行います"
+    },
+    {
+        "categoryID": "aimodel",
+        "category": "生成AIモデル",
+        "quest": "拡散モデルは、どのようなモデル？",
+        "correct": "画像にノイズを加えることで学習し、ノイズを取り除くことで画像を生成する",
+        "choices": ["画像にノイズを加えることで学習し、ノイズを取り除くことで画像を生成する", 
+        "生成器と識別器を競わせて学習させる", "入力データを潜在空間に圧縮し、類似した新しいデータを生成する", 
+        "動画などのデータを一度の処理で解析し、物体の位置と種類を高速に検出する"],
+        "explanation": "一般的に、拡散モデルは、GANやVAEと比較すると高品質だが生成に時間がかかると言われています"
+    },
+    {
+        "categoryID": "aimodel",
+        "category": "生成AIモデル",
+        "quest": "ChatGPTの基盤技術として使われているモデルアーキテクチャは次のうちどれ？",
+        "correct": "Transformer",
+        "choices": ["Transformer", "LSTM", "RNN", "ボルツマンマシン"],
+        "explanation": "ChatGPTのTは「Transformer」の頭文字です"
+    },
+    {
+        "categoryID": "aimodel",
+        "category": "生成AIモデル",
+        "quest": "次のうち適切でないのは？",
+        "correct": "マルチモーダルは音楽生成AI",
+        "choices": ["マルチモーダルは音楽生成AI", "Soraは動画生成AI", "Claudeは対話型AI", "Codexはコード生成AI"],
+        "explanation": "マルチモーダルは、テキスト・音声・画像など複数のモダリティを組み合わせて処理する手法・技術をさします"
+    },
+    {
+        "categoryID": "aimodel",
+        "category": "生成AIモデル",
+        "quest": "GPTなどでは、人がAIの回答を評価しモデルを改善する学習手法が使われている。これをなんという？",
+        "correct": "RLHF",
+        "choices": ["RLHF", "ハルシネーション", "弱いAI", "転移学習"],
+        "explanation": "RLHFはReinforcement Learning from Human Feedback（人のフィードバックからの強化学習）の略語です"
+    },
+    {
         "categoryID": "",
         "category": "sample",
         "quest": "",
