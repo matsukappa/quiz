@@ -1,0 +1,44 @@
+[
+    {
+        "question":"単独で個人情報となるもの　をタップしよう",
+        "choices" :[
+            {"text": "氏名", "correct": false},
+            {"text": "血液型", "correct": true}
+        ]
+    },
+    {
+        "question":"単独で個人情報となるもの　をタップしよう",
+        "choices" :[
+            {"text": "住所", "correct": false},
+            {"text": "最寄り駅", "correct": true}
+        ]
+    },
+    {
+        "question":"単独で個人情報となるもの　をタップしよう",
+        "choices" :[
+            {"text": "マイナンバー", "correct": false},
+            {"text": "MBTI診断結果", "correct": true}
+        ]
+    },
+    {
+        "question":"単独で個人情報となるもの　をタップしよう",
+        "choices" :[
+            {"text": "私用の電話番号", "correct": false},
+            {"text": "会社代表電話番号", "correct": true}
+        ]
+    },
+    {
+        "question":"単独で個人情報となるもの　をタップしよう",
+        "choices" :[
+            {"text": "運転免許証番号", "correct": false},
+            {"text": "宝くじ番号", "correct": true}
+        ]
+    },
+    {
+        "question":"単独で個人情報となるもの　をタップしよう",
+        "choices" :[
+            {"text": "顔写真", "correct": false},
+            {"text": "オススメ料理の写真", "correct": true}
+        ]
+    }
+]

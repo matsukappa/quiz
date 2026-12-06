@@ -1,0 +1,54 @@
+[
+    {
+        "question":"「AIが学習した時点以降の情報をもっていないことを表す言葉」以外を消そう",
+        "choices" :[
+            {"text": "ナレッジカットオフ", "correct": true},
+            {"text": "ハルシネーション", "correct": false},
+            {"text": "ファインチューニング", "correct": false},
+            {"text": "エントロピー", "correct": false},
+            {"text": "バイアス", "correct": false},
+            {"text": "勾配消失", "correct": false }
+        ]
+    },
+    {
+        "question":"「既存モデルに特定のデータで学習させて精度を上げる手法」以外を消そう",
+        "choices" :[
+            {"text": "ファインチューニング", "correct": true},
+            {"text": "RAG", "correct": false},
+            {"text": "正則化", "correct": false},
+            {"text": "蒸留", "correct": false},
+            {"text": "量子化", "correct": false},
+            {"text": "方策勾配法", "correct": false}
+        ]
+    },
+    {
+        "question":"「生成AIが外部のデータベースを検索してから回答を作る技術」以外を消そう",
+        "choices" :[
+            {"text": "RAG", "correct": true},
+            {"text": "ファインチューニング", "correct": false},
+            {"text": "正則化", "correct": false},
+            {"text": "蒸留", "correct": false},
+            {"text": "量子化", "correct": false},
+            {"text": "方策勾配法", "correct": false}
+        ]
+    },
+    {
+        "question":"「長い文章をAIが処理しやすい大きさに分割した際の、ひとまとまりの単位」以外を消そう",
+        "choices" :[
+            {"text": "チャンク", "correct": true},
+            {"text": "バッチ", "correct": false},
+            {"text": "エポック", "correct": false},
+            {"text": "ユニット", "correct": false},
+            {"text": "バイト", "correct": false}
+        ]
+    },
+    {
+        "question":"「」以外を消そう",
+        "choices" :[
+            {"text": "", "correct": true},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false}
+        ]
+    }
+]
