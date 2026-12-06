@@ -1,0 +1,80 @@
+[
+    {
+        "question": "「1956年ダートマス会議で使用され第1次AIブームのきっかけとなった言葉」以外を消そう",
+        "choices": [
+            {"text": "人工知能", "correct": true},
+            {"text": "強化学習", "correct": false},
+            {"text": "self-attention", "correct": false},
+            {"text": "人間中心の社会", "correct": false},
+            {"text": "スケーリング則", "correct": false},
+            {"text": "numpy", "correct": false},
+            {"text": "GPU", "correct": false}
+        ]
+    },
+    {
+        "question": "「第1次AIブームの時期」以外を消そう",
+        "choices": [
+            {"text": "1950年代～1960年代", "correct": true},
+            {"text": "1910年代～1920年代", "correct": false},
+            {"text": "1980年代～1990年代", "correct": false},
+            {"text": "2010年代～2020年代", "correct": false},
+            {"text": "1870年代～1880年代", "correct": false}
+        ]
+    },
+    {
+        "question": "「第1次AIブームの特徴的な技術」以外を消そう",
+        "choices": [
+            {"text": "推論・探索", "correct": true},
+            {"text": "強化学習", "correct": false},
+            {"text": "エキスパートシステム", "correct": false},
+            {"text": "回帰分析", "correct": false},
+            {"text": "GPT", "correct": false},
+            {"text": "C++", "correct": false},
+            {"text": "深層学習", "correct": false}
+        ]
+    },
+    {
+        "question": "「ルールベース型AIの特徴」以外を消そう",
+        "choices": [
+            {"text": "人がルールを決める", "correct": true},
+            {"text": "深層学習でモデルを作る", "correct": false},
+            {"text": "中身がブラックボックス", "correct": false},
+            {"text": "生成AIに使用される", "correct": false}
+        ]
+    },
+    {
+        "question": "「第2次AIブームが始まる時期」以外を消そう",
+        "choices": [
+            {"text": "1980年代", "correct": true},
+            {"text": "2000年代", "correct": false},
+            {"text": "1960年代", "correct": false},
+            {"text": "1940年代", "correct": false},
+            {"text": "2020年代", "correct": false},
+            {"text": "1920年代", "correct": false},
+            {"text": "1900年代", "correct": false}
+        ]
+    },
+    {
+        "question": "「第2次AIブームの特徴的な技術」以外を消そう",
+        "choices": [
+            {"text": "エキスパートシステム", "correct": true},
+            {"text": "強化学習", "correct": false},
+            {"text": "次元削減", "correct": false},
+            {"text": "回帰分析", "correct": false},
+            {"text": "Transformer", "correct": false},
+            {"text": "Python", "correct": false},
+            {"text": "深層学習", "correct": false}
+        ]
+    },
+    {
+        "question": "「第3次AIブームの特徴的な技術」以外を消そう",
+        "choices": [
+            {"text": "ディープラーニング", "correct": true},
+            {"text": "電卓", "correct": false},
+            {"text": "ルールベース", "correct": false},
+            {"text": "推論・探索", "correct": false},
+            {"text": "ボルツマンマシン", "correct": false},
+            {"text": "制約付きボルツマンマシン", "correct": false}
+        ]
+    }
+]

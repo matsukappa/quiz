@@ -1,0 +1,22 @@
+[
+    {
+        "question":"「」以外を消そう",
+        "choices" :[
+            {"text": "", "correct": true},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false }
+        ]
+    },
+    {
+        "question":"「」以外を消そう",
+        "choices" :[
+            {"text": "", "correct": true},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false},
+            {"text": "", "correct": false}
+        ]
+    }
+]

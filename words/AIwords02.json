@@ -1,0 +1,81 @@
+[
+    {
+        "question":"「人の指示に基づいて自ら判断してタスクを実行するAI」以外を消そう",
+        "choices" :[
+            {"text": "AIエージェント", "correct": true},
+            {"text": "シンギュラリティ", "correct": false},
+            {"text": "トイ・プロブレム", "correct": false},
+            {"text": "強化学習", "correct": false},
+            {"text": "深層学習", "correct": false },
+            { "text": "エキスパートシステム", "correct": false}
+        ]
+    },
+    {
+        "question": "「人のフィードバックを利用した強化学習を表す言葉」以外を消そう",
+        "choices": [
+            {"text": "RLHF", "correct": true},
+            {"text": "LSTM", "correct": false},
+            {"text": "CNN", "correct": false},
+            {"text": "Python", "correct": false},
+            {"text": "OCN", "correct": false},
+            {"text": "VAE", "correct": false}
+        ]
+    },
+    {
+        "question": "「特定のタスクのみできるAIを表す言葉」以外を消そう",
+        "choices": [
+            {"text": "弱いAI", "correct": true},
+            {"text": "強いAI", "correct": false},
+            {"text": "速いAI", "correct": false},
+            {"text": "未来のAI", "correct": false},
+            {"text": "賢いAI", "correct": false},
+            {"text": "すごいAI", "correct": false},
+            {"text": "眠いAI", "correct": false},
+            {"text": "遅いAI", "correct": false}
+        ]
+    },
+    {
+        "question": "「大規模言語学習モデル」以外を消そう",
+        "choices": [
+            {"text": "LLM", "correct": true},
+            {"text": "AUC", "correct": false},
+            {"text": "MAE", "correct": false},
+            {"text": "MSE", "correct": false},
+            {"text": "GPU", "correct": false},
+            {"text": "CPU", "correct": false}
+        ]
+    },
+    {
+        "question": "「AIが進化し人間の知能を超える特異点を表す言葉」以外を消そう",
+        "choices": [
+            {"text": "シンギュラリティ", "correct": true},
+            {"text": "特異値分解", "correct": false},
+            {"text": "バギング", "correct": false},
+            {"text": "ランダムフォレスト", "correct": false},
+            {"text": "潜在空間", "correct": false},
+            {"text": "スパム", "correct": false}
+        ]
+    },
+    {
+        "question": "「AIが人間と区別できない受け答えをできるか調べるテスト」以外を消そう",
+        "choices": [
+            {"text": "チューリング・テスト", "correct": true},
+            {"text": "マシュマロテスト", "correct": false},
+            {"text": "スタンフォード監獄実験", "correct": false},
+            {"text": "交差検証", "correct": false},
+            {"text": "再現率", "correct": false},
+            {"text": "モンテカルロ法", "correct": false}
+        ]
+    },
+    {
+        "question": "「ヴァーナー・ヴィンジさんがやったこと」以外を消そう",
+        "choices": [
+            {"text": "シンギュラリティの概念の普及", "correct": true},
+            {"text": "チューリング・テスト考案", "correct": false},
+            {"text": "Transformer発表", "correct": false},
+            {"text": "ChatGPT開発", "correct": false},
+            {"text": "ノーベル物理学賞受賞", "correct": false},
+            {"text": "世界初LLM実現", "correct": false}
+        ]
+    }
+]

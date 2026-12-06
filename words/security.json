@@ -1,0 +1,60 @@
+[
+    {
+        "question":"「犯罪者が他の送信者を騙ってメール等を送り、偽サイトへ誘導する詐欺」以外を消そう",
+        "choices" :[
+            {"text": "フィッシング詐欺", "correct": true},
+            {"text": "スミッシング", "correct": false},
+            {"text": "マルウェア", "correct": false},
+            {"text": "ランサムウェア", "correct": false},
+            {"text": "ベイティング", "correct": false }
+        ]
+    },{
+        "question":"「パソコンへ侵入しファイルを使えなくし、復旧と引き換えに金銭を要求するソフト」以外を消そう",
+        "choices" :[
+            {"text": "ランサムウェア", "correct": true},
+            {"text": "スミッシング", "correct": false},
+            {"text": "スピアフィッシング", "correct": false},
+            {"text": "フィッシング詐欺", "correct": false},
+            {"text": "ベイティング", "correct": false }
+        ]
+    },{
+        "question":"「偽サイトへ誘導し情報を盗み出す詐欺のうち、特にSMSを使うもの」以外を消そう",
+        "choices" :[
+            {"text": "スミッシング", "correct": true},
+            {"text": "ランサムウェア", "correct": false},
+            {"text": "スピアフィッシング", "correct": false},
+            {"text": "預貯金詐欺", "correct": false},
+            {"text": "ベイティング", "correct": false }
+        ]
+    },
+    {
+        "question":"「無料特典など利用者の興味をひくものを使ってマルウェア感染や情報窃取すること」以外を消そう",
+        "choices" :[
+            {"text": "ベイティング", "correct": true},
+            {"text": "スミッシング", "correct": false},
+            {"text": "ランサムウェア", "correct": false},
+            {"text": "ブラックメール", "correct": false},
+            {"text": "ソーシャルエンジニアリング", "correct": false}
+        ]
+    },
+    {
+        "question":"「ブラックメールの意味」以外を消そう",
+        "choices" :[
+            {"text": "恐喝・脅迫", "correct": true},
+            {"text": "サイズが1GB以上あるメール", "correct": false},
+            {"text": "ウィルスが添付されたメール", "correct": false},
+            {"text": "個人情報が含まれたメール", "correct": false}
+        ]
+    },
+    {
+        "question":"「パソコンなどデバイスに害を与えるソフトウェア全般を表す言葉」以外を消そう",
+        "choices" :[
+            {"text": "マルウェア", "correct": true},
+            {"text": "隠しファイル", "correct": false},
+            {"text": "ハルシネーション", "correct": false},
+            {"text": "ディープフェイク", "correct": false},
+            {"text": "クラッシュ", "correct": false},
+            {"text": "フリーズ", "correct": false}
+        ]
+    }
+]

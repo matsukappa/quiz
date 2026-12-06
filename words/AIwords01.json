@@ -1,0 +1,68 @@
+[
+    {
+        "question":"「生成AIに入力する指示文」以外を消そう",
+        "choices" :[
+            {"text": "プロンプト", "correct": true},
+            {"text": "チャンク", "correct": false},
+            {"text": "エージェント", "correct": false},
+            {"text": "シーケンス", "correct": false},
+            {"text": "バッチ", "correct": false },
+            { "text": "ビッグデータ", "correct": false}
+        ]
+    },
+    {
+        "question": "「生成AIが、誤った内容をもっともらしく回答すること」以外を消そう",
+        "choices": [
+            {"text": "ハルシネーション", "correct": true},
+            {"text": "イリュージョン", "correct": false},
+            {"text": "エラー", "correct": false},
+            {"text": "ミスパーセプション", "correct": false},
+            {"text": "ミステイクス", "correct": false},
+            {"text": "スキャム", "correct": false}
+        ]
+    },
+    {
+        "question": "「AIが文章を処理するときの最小単位」以外を消そう",
+        "choices": [
+            {"text": "トークン", "correct": true},
+            {"text": "ボット", "correct": false},
+            {"text": "OCR", "correct": false},
+            {"text": "RPA", "correct": false},
+            {"text": "LLM", "correct": false},
+            {"text": "エンコーダ", "correct": false}
+        ]
+    },
+    {
+        "question": "「AIがテキスト・画像・音声など複数種類の情報を処理する技術」以外を消そう",
+        "choices": [
+            {"text": "マルチモーダル", "correct": true},
+            {"text": "マルチパート", "correct": false},
+            {"text": "多層パーセプトロン", "correct": false},
+            {"text": "セルフアテンション", "correct": false},
+            {"text": "デコーダ", "correct": false},
+            {"text": "エンコーダ", "correct": false}
+        ]
+    },
+    {
+        "question": "「AIにタスクの指示を出す時に、出力例を少し入れる方法」以外を消そう",
+        "choices": [
+            {"text": "Few-shot プロンプティング", "correct": true},
+            {"text": "例示 プロンプティング", "correct": false},
+            {"text": "Small プロンプティング", "correct": false},
+            {"text": "Step プロンプティング", "correct": false},
+            {"text": "ステップ プロンプティング", "correct": false},
+            {"text": "解決 プロンプティング", "correct": false}
+        ]
+    },
+    {
+        "question": "「AIにタスクの指示を出す時に、出力例を全く入れない方法」以外を消そう",
+        "choices": [
+            {"text": "Zero-shot プロンプティング", "correct": true},
+            {"text": "アンチ プロンプティング", "correct": false},
+            {"text": "No-shot プロンプティング", "correct": false},
+            {"text": "Step プロンプティング", "correct": false},
+            {"text": "ダイレクト プロンプティング", "correct": false},
+            {"text": "直結 プロンプティング", "correct": false}
+        ]
+    }
+]

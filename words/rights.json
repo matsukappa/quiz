@@ -1,0 +1,53 @@
+[
+    {
+        "question":"「自分の創作物が無断で公に利用されない権利」以外を消そう",
+        "choices" :[
+            {"text": "著作権", "correct": true},
+            {"text": "特許権", "correct": false},
+            {"text": "商標権", "correct": false},
+            {"text": "意匠権", "correct": false},
+            {"text": "パブリシティ権", "correct": false },
+            { "text": "産業財産権", "correct": false}
+        ]
+    },{
+        "question":"「発明を独占的に使用できる権利」以外を消そう",
+        "choices" :[
+            {"text": "特許権", "correct": true},
+            {"text": "著作権", "correct": false},
+            {"text": "商標権", "correct": false},
+            {"text": "意匠権", "correct": false},
+            {"text": "パブリシティ権", "correct": false },
+            { "text": "発明権", "correct": false}
+        ]
+    },{
+        "question":"「商品・サービスのマークを使用できる権利」以外を消そう",
+        "choices" :[
+            {"text": "商標権", "correct": true},
+            {"text": "著作権", "correct": false},
+            {"text": "特許権", "correct": false},
+            {"text": "意匠権", "correct": false},
+            {"text": "パブリシティ権", "correct": false },
+            { "text": "請求権", "correct": false}
+        ]
+    },{
+        "question":"「デザインを独占的に使用できる権利」以外を消そう",
+        "choices" :[
+            {"text": "意匠権", "correct": true},
+            {"text": "著作権", "correct": false},
+            {"text": "特許権", "correct": false},
+            {"text": "商標権", "correct": false},
+            {"text": "パブリシティ権", "correct": false },
+            { "text": "生存権", "correct": false}
+        ]
+    },{
+        "question":"「有名人の顧客集客力を独占的に使う権利」以外を消そう",
+        "choices" :[
+            {"text": "パブリシティ権", "correct": true},
+            {"text": "著作権", "correct": false},
+            {"text": "特許権", "correct": false},
+            {"text": "商標権", "correct": false},
+            {"text": "意匠権", "correct": false },
+            { "text": "プライバシー権", "correct": false}
+        ]
+    }
+]

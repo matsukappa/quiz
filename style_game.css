@@ -1,0 +1,60 @@
+body{
+    font-family:sans-serif;
+    text-align:center;
+    margin:20px;
+}
+#questionNo{
+    font-size: 14px;
+    color: #666;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+#field{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+
+    margin-top:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    border:2px solid #ccc;
+    border-radius:8px;
+
+    padding:12px;
+    text-align:center;
+
+    box-shadow:2px 2px 5px rgba(0,0,0,0.2);
+
+    cursor:pointer;
+}
+.boom{
+    transform: scale(1.3);
+}
+
+.confetti{
+  position: fixed;
+  top: -20px;
+  font-size: 24px;
+  z-index: 9999;
+  animation: fall linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform: translateY(110vh) rotate(720deg);
+  }
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(-20px) rotate(0deg);
+  }
+
+  to {
+    transform: translateY(110vh) rotate(720deg);
+  }
+
+}

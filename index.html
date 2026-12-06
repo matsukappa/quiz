@@ -9,61 +9,34 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI関連クイズ</title>
-    <link rel="stylesheet" href="style.css">
+    <title>AI用語を覚えよう</title>
+    <style>
+    body{
+        background:hwb(127 91% 2%);
+        display: flex;
+        flex-direction: column;
+        font-family:"Meiryo";
+        justify-content: center; /* 縦中央 */
+        align-items: center;     /* 横中央 */
+        height: 100vh;
+    }
+    button {
+        font-size: 20px;
+        padding:10px 10px;
+    }
+    </style>
 </head>
 <body>
 
-<h1>AI関連クイズ</h1>
-<div class="button-area">
-  <button id="btn-aimodel" onclick="startQuiz('生成AIモデル','aimodel')">生成AIモデル</button>
-  <button id="btn-aiboom" onclick="startQuiz('AIのブーム','aiboom')">AIのブーム</button>
-  <button id="btn-aiagent" onclick="startQuiz('AIエージェント','aiagent')">AIエージェント</button>
-  <button id="btn-rag" onclick="startQuiz('RAG','rag')">RAG</button>
-  <button id="btn-deepfake" onclick="startQuiz('ディープフェイク','deepfake')">ディープフェイク
-  <button id="btn-ailaw" onclick="startQuiz('AI新法','ailaw')">AI新法</button></button>
-  <button id="btn-privacy" onclick="startQuiz('個人情報','privacy')">個人情報</button></button>
-  <button id="btn-rights" onclick="startQuiz('いろいろな権利','rights')">いろいろな権利</button></button>
-  <button id="btn-machinelearning" onclick="startQuiz('機械学習','machinelearning')">機械学習</button>
-  <button id="btn-neuralnetwork" onclick="startQuiz('ニューラルネットワーク','neuralnetwork')">ニューラルネットワーク</button>
-  <button id="btn-statistics" onclick="startQuiz('統計学','statistics')">統計学</button>
-</div>
+<h3>まずは覚えよう</h3>
+<button onclick="location.href='index_words.html'">
+    📚 用語練習
+</button>
+<br>
+<h3>クイズにチャレンジしよう</h3>
+<button onclick="location.href='index_quiz.html'">
+    🧠 AIクイズ
+</button>
 
-<script>
-const categoryList = [
-    { id: "aimodel", name: "生成AIモデル" },
-    { id: "aiboom", name: "AIのブーム" },
-    { id: "aiagent", name: "AIエージェント" },
-    { id: "rag", name: "RAG" },
-    { id: "deepfake", name: "ディープフェイク" },
-    { id: "ailaw", name: "AI新法" },
-    { id: "privacy", name: "個人情報" },
-    { id: "rights", name: "いろいろな権利" },
-    { id: "machinelearning", name: "機械学習" },
-    { id: "neuralnetwork", name: "ニューラルネットワーク" },
-    { id: "statistics", name: "統計学" }
-];
-categoryList.forEach(category => {
-
-    if (
-        localStorage.getItem(
-            `clear_${category.id}`
-        ) === "true"
-    ) {
-
-        document.getElementById(
-            `btn-${category.id}`
-        ).textContent =
-            `${category.name} ✅`;
-    }
-
-});
-
-function startQuiz(category, categoryID) {
-    localStorage.setItem("category", category);
-    localStorage.setItem("categoryID", categoryID);
-    location.href = "quiz.html";
-}
-</script>
 </body>
 </html>

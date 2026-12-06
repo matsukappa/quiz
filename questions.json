@@ -439,6 +439,38 @@
         "explanation": "RLHFはReinforcement Learning from Human Feedback（人のフィードバックからの強化学習）の略語です"
     },
     {
+        "categoryID": "aigovernance",
+        "category": "AIガバナンス",
+        "quest": "政府は2019年に統合イノベーション戦略推進会議で、（　）中心のAI社会原則を決定した",
+        "correct": "人間",
+        "choices": ["人間", "技術", "大企業", "政府"],
+        "explanation": "人間中心の原則、プライバシー確保の原則、セキュリティ確保の原則などが掲げられています"
+    },
+    {
+        "categoryID": "aigovernance",
+        "category": "AIガバナンス",
+        "quest": "統合イノベーション戦略推進会議の基本理念ではないものは？",
+        "correct": "人間の代わりに機械が労働を担う社会",
+        "choices": ["人間の代わりに機械が労働を担う社会", "人間の尊厳が尊重される社会", "多様な背景を持つ人々が多様な幸せを追求できる社会", "持続性ある社会"],
+        "explanation": "AIを人類の公共財として活用し、持続可能性へとつなげることが重要、と考えています"
+    },
+    {
+        "categoryID": "aigovernance",
+        "category": "AIガバナンス",
+        "quest": "経済産業省によるAI事業者ガイドラインが対象としているのは？",
+        "correct": "AIの開発・提供・利用を担う全ての人",
+        "choices": ["AIの開発・提供・利用を担う全ての人", "経済産業省", "LLM開発者", "海外のAI関連企業"],
+        "explanation": "「様々な事業活動においてAIの開発・提供・利⽤を担う全ての者（政府・⾃治体等の公的機関を含む）を対象」と記載されています"
+    },
+    {
+        "categoryID": "aigovernance",
+        "category": "AIガバナンス",
+        "quest": "企業がAIガバナンス体制を整備する目的として適切なものは？",
+        "correct": "AI利用に伴うリスクを管理する",
+        "choices": ["AI利用に伴うリスクを管理する", "全従業員にAI開発を義務付ける", "AI利用を全面禁止する", "AIモデルを必ず自社開発する"],
+        "explanation": "企業はAI活用とリスク管理のバランスを取りながら、社内ルールや責任体制を整備する必要があります"
+    },
+    {
         "categoryID": "",
         "category": "sample",
         "quest": "",

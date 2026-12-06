@@ -1,0 +1,39 @@
+[
+    {
+        "question":"「正解データを使って機械が学習する方法」以外を消そう",
+        "choices" :[
+            {"text": "教師あり学習", "correct": true},
+            {"text": "教師なし学習", "correct": false},
+            {"text": "強化学習", "correct": false},
+            {"text": "教師強制", "correct": false},
+            {"text": "交差検証", "correct": false }
+        ]
+    },
+    {
+        "question":"「教師あり学習の例」以外を消そう",
+        "choices" :[
+            {"text": "K近傍法", "correct": true},
+            {"text": "K平均法", "correct": false},
+            {"text": "主成分分析", "correct": false},
+            {"text": "階層クラスタリング", "correct": false}
+        ]
+    },{
+        "question":"「正解ラベルを使わずに機械が学習する方法」以外を消そう",
+        "choices" :[
+            {"text": "教師なし学習", "correct": true},
+            {"text": "教師あり学習", "correct": false},
+            {"text": "強化学習", "correct": false},
+            {"text": "正則化", "correct": false},
+            {"text": "カーネルトリック", "correct": false }
+        ]
+    },{
+        "question":"「正解ラベルを使わずに機械が学習する方法」以外を消そう",
+        "choices" :[
+            {"text": "教師なし学習", "correct": true},
+            {"text": "過学習", "correct": false},
+            {"text": "強化学習", "correct": false},
+            {"text": "正則化", "correct": false},
+            {"text": "カーネルトリック", "correct": false }
+        ]
+    }
+]

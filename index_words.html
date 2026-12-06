@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI用語を覚えよう</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_footer.css">
+    <style>
+    body{
+        background:#eef7ff;
+        display: flex;
+        flex-direction: column;
+        font-family:"Meiryo";
+        justify-content: center; /* 縦中央 */
+        align-items: center;     /* 横中央 */
+        height: 100vh;
+        .button-area button {
+          width: 200px;
+          font-size: 18px;
+          padding: 6px 6px;          
+          margin:5px;
+      }
+
+    }
+    </style>
+</head>
+<body>
+
+<h3>AI用語 おぼえよう！</h3>
+<div class="button-area">
+<button onclick="startGame('AIwords01')">
+  いろいろなAI用語１
+</button>
+<button onclick="startGame('AIwords02')">
+  いろいろなAI用語２
+</button>
+<button onclick="startGame('aiboom')">
+  AIのブーム
+</button>
+<button onclick="startGame('security')">
+  セキュリティ
+</button>
+<button onclick="startGame('rights')">
+  権利
+</button>
+<button onclick="startGame('ml')">
+  機械学習
+</button>
+</div>
+<br>
+<div class="footerbutton-area">
+    <button onclick="location.href='index.html'">戻る</button>
+</div>
+
+<script>
+function startGame(genre){
+  console.log(genre);
+  location.href = `game_words.html?genre=${genre}`;
+}
+</script>
+</body>
+</html>

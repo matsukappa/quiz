@@ -82,16 +82,3 @@ h1 {
 
     margin: 0 auto;
 }
-.footerbutton-area {
-  display: flex;
-  flex-direction: column;
-  margin-top: 10px;
-  gap: 10px;
-  max-width: 200px;
-
-  margin: 30px auto 0 auto;
-}
-.footerbutton button {
-    font-size: 12px;
-    padding: 12px 12px;
-}
