@@ -73,7 +73,7 @@ function loadQuestion(){
 
         card.style.transform = `rotate(${angle}deg)`;
 
-        card.addEventListener("click", () => {
+        card.addEventListener("click", (event) => {
             if(gameEnd){
                 return;
             }
@@ -86,10 +86,34 @@ function loadQuestion(){
                 gameEnd = true;
                 document.getElementById("retryBtn").hidden = false;
             }else{
-
-                card.textContent = "🐾";
                 card.style.background = "rgb(243, 230, 167)";
-                card.classList.add("boom"); 
+                
+                //火花
+                const particles = ["💥","🔥"];
+                for(let i=0;i<8;i++){
+                    const p = document.createElement("div");
+                    p.textContent = particles[Math.floor(Math.random()*particles.length)];
+
+                    p.style.position = "fixed";
+                    p.style.left = event.clientX + "px";
+                    p.style.top = event.clientY + "px";
+
+                    document.body.appendChild(p);
+
+                    const x = (Math.random()-0.5)*200;
+                    const y = (Math.random()-0.5)*200;
+
+                    p.animate([
+                        {transform:"translate(0,0)", opacity:1},
+                        {transform:`translate(${x}px,${y}px)`, opacity:0}
+                    ],{
+                        duration:400
+                    });
+                    setTimeout(()=>p.remove(),300);
+                }
+
+                card.style.opacity = "0.8";
+                card.style.transform = "scale(0.9)";
                 setTimeout(() => {
                     card.style.visibility = "hidden";
                     remainingWrongCards--;

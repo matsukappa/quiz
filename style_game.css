@@ -14,6 +14,8 @@ body{
 
 #question{
     font-size: 18px;
+    
+    text-align: left;
 }
 .card{
     background:white;
@@ -28,6 +30,7 @@ body{
 
     cursor:pointer;
 }
+
 .boom{
     transform: scale(1.3);
 }
