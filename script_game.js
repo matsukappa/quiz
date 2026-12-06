@@ -10,7 +10,6 @@ async function loadQuestions(){
     loadQuestion();
 }
 
-
 const cards = document.querySelectorAll(".card");
 const field = document.getElementById("field");
 const retryBtn = document.getElementById("retryBtn");
@@ -59,7 +58,7 @@ function loadQuestion(){
     choices.sort(() => Math.random() - 0.5);
     document.getElementById("progress").textContent =
         "😸".repeat(currentQuestion ) +
-        "🟡".repeat(1) +
+        "●".repeat(1) +
         "〇".repeat(questions.length - currentQuestion - 1);
     document.getElementById("question").textContent = questions[currentQuestion].question;
     choices.forEach(choice => {
