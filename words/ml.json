@@ -18,7 +18,7 @@
             {"text": "階層クラスタリング", "correct": false}
         ]
     },{
-        "question":"「正解ラベルを使わずに機械が学習する方法」以外を消そう",
+        "question":"「正解ラベルを使わず、データの特徴やパターンを見つけて学習する方法」以外を消そう",
         "choices" :[
             {"text": "教師なし学習", "correct": true},
             {"text": "教師あり学習", "correct": false},
@@ -27,11 +27,11 @@
             {"text": "カーネルトリック", "correct": false }
         ]
     },{
-        "question":"「正解ラベルを使わずに機械が学習する方法」以外を消そう",
+        "question":"「報酬最大化を目指して機械が自ら試行錯誤し学習する方法」以外を消そう",
         "choices" :[
-            {"text": "教師なし学習", "correct": true},
+            {"text": "強化学習", "correct": true},
             {"text": "過学習", "correct": false},
-            {"text": "強化学習", "correct": false},
+            {"text": "教師なし学習", "correct": false},
             {"text": "正則化", "correct": false},
             {"text": "カーネルトリック", "correct": false }
         ]

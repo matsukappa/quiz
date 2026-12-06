@@ -41,5 +41,14 @@
             {"text": "ユニット", "correct": false},
             {"text": "バイト", "correct": false}
         ]
+    },
+    {
+        "question":"「AIが回答を生成する際に参考情報として与えられるデータのこと」以外を消そう",
+        "choices" :[
+            {"text": "コンテキスト", "correct": true},
+            {"text": "プロンプト", "correct": false},
+            {"text": "パラメータ", "correct": false},
+            {"text": "ノイズ", "correct": false}
+        ]
     }
 ]

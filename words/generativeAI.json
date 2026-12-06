@@ -1,0 +1,66 @@
+[
+    {
+        "question":"「2018年にOpenAIが発表した大規模言語モデル」以外を消そう",
+        "choices" :[
+            {"text": "GPT", "correct": true},
+            {"text": "BERT", "correct": false},
+            {"text": "Gemini", "correct": false},
+            {"text": "Llama", "correct": false},
+            {"text": "YOLO", "correct": false},
+            {"text": "Lylia", "correct": false},
+            {"text": "Sora", "correct": false},
+            {"text": "DALL-E", "correct": false }
+        ]
+    },
+    {
+        "question":"「人間のフィードバック（RLHF）を活用し、ChatGPT初期版の基盤となったモデル」以外を消そう",
+        "choices" :[
+            {"text": "GPT-3.5", "correct": true},
+            {"text": "GPT-3", "correct": false},
+            {"text": "InstructGPT", "correct": false},
+            {"text": "GPT-2", "correct": false}
+        ]
+    },
+    {
+        "question":"「ChatGPTで特定の目的向けに作成・共有できるカスタムAI」以外を消そう",
+        "choices" :[
+            {"text": "GPTs", "correct": true},
+            {"text": "Codex", "correct": false},
+            {"text": "Operator", "correct": false},
+            {"text": "DALL-E", "correct": false},
+            {"text": "InstructGPT", "correct": false},
+            {"text": "Code Interpreter", "correct": false}
+        ]
+    },
+    {
+        "question":"「OpenAIが開発したコード生成AIモデル」以外を消そう",
+        "choices" :[
+            {"text": "Codex", "correct": true},
+            {"text": "Sora", "correct": false},
+            {"text": "Operator", "correct": false},
+            {"text": "GPT-4.1", "correct": false},
+            {"text": "InstructGPT", "correct": false},
+            {"text": "Code Interpreter", "correct": false}
+        ]
+    },
+    {
+        "question":"「人間の代わりにWebブラウザを操作しタスクを実行するAIエージェント」以外を消そう",
+        "choices" :[
+            {"text": "Operator", "correct": true},
+            {"text": "Codex", "correct": false},
+            {"text": "GPT-4.1", "correct": false},
+            {"text": "InstructGPT", "correct": false},
+            {"text": "Code Interpreter", "correct": false}
+        ]
+    },
+    {
+        "question":"「Anthropicが開発した対話型生成AI」以外を消そう",
+        "choices" :[
+            {"text": "Claude", "correct": true},
+            {"text": "ChatGPT", "correct": false},
+            {"text": "Gemini", "correct": false},
+            {"text": "Genspark", "correct": false},
+            {"text": "Perplexity", "correct": false}
+        ]
+    }
+]

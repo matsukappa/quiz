@@ -22,6 +22,15 @@
         ]
     },
     {
+        "question": "「AIが人間の意図に沿って安全に行動するよう調整する取り組み」以外を消そう",
+        "choices": [
+            {"text": "AIアライメント", "correct": true},
+            {"text": "転移学習", "correct": false},
+            {"text": "量子化", "correct": false},
+            {"text": "ファインチューニング", "correct": false}
+        ]
+    },
+    {
         "question": "「特定のタスクのみできるAIを表す言葉」以外を消そう",
         "choices": [
             {"text": "弱いAI", "correct": true},
