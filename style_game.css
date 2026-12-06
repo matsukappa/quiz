@@ -3,12 +3,6 @@ body{
     text-align:center;
     margin:20px;
 }
-#questionNo{
-    font-size: 14px;
-    color: #666;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
 #field{
     display:grid;
     grid-template-columns: 1fr 1fr;
@@ -18,10 +12,14 @@ body{
     padding:20px;
 }
 
+#question{
+    font-size: 18px;
+}
 .card{
     background:white;
     border:2px solid #ccc;
     border-radius:8px;
+    font-size: 18px;
 
     padding:12px;
     text-align:center;
